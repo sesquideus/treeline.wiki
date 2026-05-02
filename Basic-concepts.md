@@ -1,0 +1,29 @@
+## Peak
+A **peak** is a point on the surface of a planet whose elevation is a local maximum: in every direction the elevation is lower.
+
+### Key col
+For every peak, there exists exactly one **key col**. If sea water level were to rise continuously, the key col is the last point connecting
+the peak in question to any higher peak. Except for the highest (root) peak of an island it is unambiguously defined.
+
+Conversely, every col is a key col for some (even if sometimes very minor) peak.
+
+
+## Confluence
+For every col, a water droplet palling on either side of the col will ultimately reach the sea.
+In many cases the rivers on both sides will join waters way before reaching the world ocean,
+thus defining a bordered area.
+
+In non-degenerate cases, a confluence is also unambiguously mapped to some key col and thus to a peak,
+and this peak will always be the highest (and by extension through the key col also most prominent)
+in the area. The confluence is then the lowest point of that peak's dominance region.
+
+However, in some degenerate cases one or both sides of a col may flow into an endorrheic basin.
+What then?
+
+## Isolation
+For every peak except the highest one it is always possible to find the nearest point, peak or not, of higher elevation.
+The exact coordinates of this **isolation limit point**, along with the nearest peak, should be stored.
+The distance and azimuth from the original peak to the ILP, and distance from ILP to the isolation parent, can
+be then computed automatically. A comment can be added to specify the relation ("southwestern ridge" or "northern flanks" or "near the summit").
+
+### Isolation limit point
