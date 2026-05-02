@@ -13,8 +13,8 @@ For every col, a water droplet palling on either side of the col will ultimately
 In many cases the rivers on both sides will join waters way before reaching the world ocean,
 thus defining a bordered area.
 
-Many key cols can share the same confluence. The special one here is the deepest col,
-separating the peak with the highest prominence among all those.
+Just like many peaks can share the same prominence parent, many key cols can share the same confluence.
+The special one here is the deepest col, separating the peak with the highest prominence among all those.
 The parent peak will always be the highest (and by extension, through the definition of the key col, also most prominent)
 in the area. The confluence is then the lowest point of that peak's dominance region.
 
