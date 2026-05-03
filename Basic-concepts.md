@@ -22,9 +22,17 @@ However, in some degenerate cases one or both sides of a col may flow into an en
 What then?
 
 ## Separating col
-For many peaks it is possible to define a **separating col**, 
-This may be the same as the key col, but often it is not – especially if the peak lies on a major ridge
-and the key col's confluence is the world ocean.
+For many peaks it is possible to define a **separating col** -- the lowest col that separates the
+peak from a higher peak, and there are no higher peaks in the area encircled by the rivers joining
+the col withits related confluence.
+
+Often, this will be the same as the key col, but sometimes it is not – especially if the peak lies on a major ridge
+and the key col's confluence is the world ocean. For instance, Ďumbier has a key col at Šuňava, 
+which is on the main continental divide (Black - Baltic Seas). The separation col lies a bit more to the southeast
+near Liptovská Teplička, at about 935 metres: both virtual droplets would join at the confluence
+of Tisza and the Danube, and there are no higher peaks than Ďumbier within this area.
+
+Whether this is actually interesting or not remains to be decided.
 
 ## Isolation
 For every peak except the highest one it is always possible to find the nearest point, peak or not, of higher elevation.
