@@ -21,6 +21,11 @@ in the area. The confluence is then the lowest point of that peak's dominance re
 However, in some degenerate cases one or both sides of a col may flow into an endorrheic basin.
 What then?
 
+## Separating col
+For many peaks it is possible to define a **separating col**, 
+This may be the same as the key col, but often it is not – especially if the peak lies on a major ridge
+and the key col's confluence is the world ocean.
+
 ## Isolation
 For every peak except the highest one it is always possible to find the nearest point, peak or not, of higher elevation.
 The exact coordinates of this **isolation limit point**, along with the nearest peak, should be stored.
